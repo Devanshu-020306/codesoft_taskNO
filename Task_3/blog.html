@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Article | BlogSpace</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="blog.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Blog<span>Space.</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#articles">Articles</a></li>
+        </ul>
+        <button id="themeToggle">🌙</button>
+    </nav>
+
+    <main class="article-container">
+        <a href="index.html" class="back-link">← Back to Articles</a>
+
+        <article id="articleContent"></article>
+
+        <section class="comments">
+            <h2>Leave a Comment 💬</h2>
+
+            <form id="commentForm">
+                <input id="commentName" placeholder="Your name" required>
+                <textarea id="commentText" placeholder="Write your comment..." required></textarea>
+                <button type="submit">Post Comment</button>
+            </form>
+
+            <div id="commentList"></div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <h2>BlogSpace.</h2>
+        <p>Sharing knowledge, one story at a time.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="blog.js"></script>
+</body>
+</html>

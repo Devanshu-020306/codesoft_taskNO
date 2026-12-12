@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlogSpace - Stories & Ideas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">Blog<span>Space.</span></div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#featured">Featured</a></li>
+            <li><a href="#articles">Articles</a></li>
+            <li><a href="#categories">Categories</a></li>
+        </ul>
+
+        <button id="themeToggle">🌙</button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <span class="tag">WELCOME TO BLOGSPACE</span>
+
+            <h1>Discover Stories.<br>
+                Explore <span>Ideas.</span>
+            </h1>
+
+            <p>
+                Read inspiring stories, explore technology,
+                discover creativity and learn something new every day.
+            </p>
+
+            <a href="#articles" class="hero-btn">Explore Articles →</a>
+        </div>
+    </section>
+
+    <!-- Featured Section -->
+    <section class="featured" id="featured">
+        <div class="section-heading">
+            <div>
+                <span class="tag">EDITOR'S PICK</span>
+                <h2>Featured Story</h2>
+            </div>
+        </div>
+
+        <div class="featured-card">
+            <div class="featured-image">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1000"
+                     alt="Developer working on laptop">
+            </div>
+
+            <div class="featured-content">
+                <span class="category">Technology</span>
+                <h2>The Future of Web Development</h2>
+
+                <p>
+                    Explore modern web technologies, new development
+                    trends and how the digital world is evolving.
+                </p>
+
+                <small>December 12, 2026 · 5 min read</small>
+
+                <a href="blog.html?id=1" class="read-more">
+                    Read Full Story →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories" id="categories">
+        <h2>Explore Categories</h2>
+
+        <div class="category-list">
+            <button>All</button>
+            <button>Technology</button>
+            <button>Lifestyle</button>
+            <button>Travel</button>
+            <button>Education</button>
+        </div>
+    </section>
+
+    <!-- Articles -->
+    <section class="articles" id="articles">
+        <div class="section-heading">
+            <div>
+                <span class="tag">OUR BLOG</span>
+                <h2>Latest Articles</h2>
+            </div>
+        </div>
+
+        <div class="blog-grid" id="blogGrid">
+            <!-- Blog cards will be added using JavaScript -->
+        </div>
+
+        <button id="loadMore" class="load-more">
+            Load More Articles
+        </button>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <h2>BlogSpace.</h2>
+        <p>Sharing knowledge, one story at a time.</p>
+        <p>© 2026 BlogSpace. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
